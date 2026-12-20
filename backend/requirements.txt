@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+anthropic
+python-dotenv
+psycopg2-binary
+pydantic
+pydantic-settings
+httpx
+python-multipart

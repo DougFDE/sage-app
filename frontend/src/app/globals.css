@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #0A0B0F;
+  --bg-panel: #12151C;
+  --border-gold: rgba(212, 175, 55, 0.3);
+  --accent-gold: #D4AF37;
+  --text-primary: #F0F0F0;
+  --text-secondary: #8A8FA8;
+
+  /* Skill colors */
+  --fitness: #EF4444;
+  --code: #3B82F6;
+  --career: #F59E0B;
+  --social: #22C55E;
+  --finance: #14B8A6;
+  --sleep: #A855F7;
+  --reading: #EAB308;
+  --nutrition: #84CC16;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button, [role="button"], select {
+  cursor: pointer;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, sans-serif;
+  margin: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--border-gold); border-radius: 2px; }
+
+.glow-gold {
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+}
